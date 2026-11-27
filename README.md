@@ -3,7 +3,7 @@
 开发和系统落地是老本行，现在用 AI 做内容、做创作者。只发自己真跑过的东西。
 
 - 个人网站：[kungeai.com](https://kungeai.com)
-- X：[@HbGeng](https://x.com/HbGeng)
+- X：[@gxiekun](https://x.com/gxiekun)
 - Instagram：[@xiekungeng](https://www.instagram.com/xiekungeng)
 
 ## 能做什么
