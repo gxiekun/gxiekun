@@ -4,6 +4,7 @@
 
 - 个人网站：[kungeai.com](https://kungeai.com)
 - X：[@gxiekun](https://x.com/gxiekun)
+- Facebook：[@gxiekun](https://www.facebook.com/gxiekun)
 - Instagram：[@xiekungeng](https://www.instagram.com/xiekungeng)
 
 ## 能做什么
